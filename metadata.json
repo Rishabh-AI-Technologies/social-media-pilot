@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Pilot",
+  "description": "All-in-one AI-powered social media management, content creation, photo-to-video studio, analytics, growth intelligence, and monetization platform for Instagram, Facebook, WhatsApp, LinkedIn, and X.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
